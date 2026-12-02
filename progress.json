@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T19:46:18.753Z",
+  "generated_at": "2026-12-02T15:13:43.522Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -481,6 +481,19 @@
       "last_pushed_at": "2026-11-26T19:46:17.165Z",
       "language": "python",
       "lines": 34
+    },
+    "problem:38": {
+      "kind": "problem",
+      "id": "38",
+      "title": "Implement AdaBoost Fit Method",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/38",
+      "path": "problems/0038-implement-adaboost-fit-method",
+      "first_solved_at": "2026-12-02T15:13:42.702Z",
+      "last_pushed_at": "2026-12-02T15:13:42.702Z",
+      "language": "python",
+      "lines": 49
     }
   }
 }
