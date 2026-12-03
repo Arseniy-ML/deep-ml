@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:48:22.290Z",
+  "generated_at": "2026-12-03T17:48:32.260Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -504,7 +504,7 @@
       "url": "https://www.deep-ml.com/problems/1224",
       "path": "problems/1224-single-linear-neuron-forward",
       "first_solved_at": "2026-12-03T17:48:21.538Z",
-      "last_pushed_at": "2026-12-03T17:48:21.538Z",
+      "last_pushed_at": "2026-12-03T17:48:31.361Z",
       "language": "python",
       "lines": 25
     }
