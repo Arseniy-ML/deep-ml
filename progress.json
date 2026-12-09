@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:02:20.571Z",
+  "generated_at": "2026-12-09T20:05:08.930Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -715,6 +715,19 @@
       "last_pushed_at": "2026-12-09T20:02:18.831Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:1222": {
+      "kind": "problem",
+      "id": "1222",
+      "title": "Gradient of a Square with Autograd",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1222",
+      "path": "problems/1222-gradient-of-a-square-with-autograd",
+      "first_solved_at": "2026-12-09T20:05:07.969Z",
+      "last_pushed_at": "2026-12-09T20:05:07.969Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
