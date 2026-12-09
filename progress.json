@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:30:40.857Z",
+  "generated_at": "2026-12-09T19:41:21.840Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -676,6 +676,19 @@
       "last_pushed_at": "2026-12-09T19:30:39.974Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:1231": {
+      "kind": "problem",
+      "id": "1231",
+      "title": "BatchNorm1d Forward in Eval Mode",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1231",
+      "path": "problems/1231-batchnorm1d-forward-in-eval-mode",
+      "first_solved_at": "2026-12-09T19:41:20.837Z",
+      "last_pushed_at": "2026-12-09T19:41:20.837Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
